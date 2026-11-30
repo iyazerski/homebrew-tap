@@ -1,6 +1,6 @@
 cask "ludolph" do
-  version "0.2.27"
-  sha256 "7b15b6ab8af3f74757489767b403972244b3d63d776bbb3567434ac38c5a068a"
+  version "0.2.28"
+  sha256 "4c5165e995446ac23d7c260535520fc58c8129180140a4564b7e5155a4dc45d7"
 
   url "https://github.com/iyazerski/ludolph/releases/download/v#{version}/Ludolph.zip"
   name "Ludolph"
