@@ -6,7 +6,7 @@ Mac apps and command-line tools by [Ihar Yazerski](https://github.com/iyazerski)
 
 ```sh
 brew install --cask iyazerski/tap/fettle
-brew install --cask iyazerski/tap/ludolph
+brew install --cask iyazerski/tap/piron
 brew install --cask iyazerski/tap/clipsync
 brew install iyazerski/tap/lspyx
 ```
@@ -17,7 +17,7 @@ To install by the short name, add and trust the tap once. Homebrew loads casks f
 brew tap iyazerski/tap
 brew trust iyazerski/tap
 brew install --cask fettle
-brew install --cask ludolph
+brew install --cask piron
 brew install --cask clipsync
 brew install lspyx
 ```
@@ -27,7 +27,7 @@ brew install lspyx
 | Name | Install | What it does |
 | --- | --- | --- |
 | [Fettle](https://github.com/iyazerski/fettle) | `brew install --cask iyazerski/tap/fettle` | Fix grammar and translate selected text in any Mac app with one shortcut. |
-| [Ludolph](https://github.com/iyazerski/ludolph) | `brew install --cask iyazerski/tap/ludolph` | A fast, native Mac app to run and follow pi coding agents, from the Mac or your phone. |
+| [Piron](https://github.com/iyazerski/piron) | `brew install --cask iyazerski/tap/piron` | Tiny and fast native Rust app for coding agents on Apple Metal, powered by pi. |
 | [lspyx](https://github.com/iyazerski/lspyx) | `brew install iyazerski/tap/lspyx` | Python code navigation and diagnostics for AI coding agents, as an MCP server and CLI. Runs on macOS and Linux. |
 | [clipsync](https://github.com/iyazerski/clipsync) | `brew install --cask iyazerski/tap/clipsync` | Copy on one device, paste on another. Sync your clipboard across Mac, Windows, and Android. |
 
@@ -37,4 +37,4 @@ These apps aren't notarized by Apple, so macOS blocks each one the first time yo
 
 ## Updates
 
-Each project's release pipeline updates its cask or formula here. Apps that update themselves, like Fettle, Ludolph, and clipsync, are marked `auto_updates`, so `brew upgrade` leaves them alone unless you add `--greedy`.
+Each project's release pipeline updates its cask or formula here. Apps that update themselves, like Fettle, Piron, and clipsync, are marked `auto_updates`, so `brew upgrade` leaves them alone unless you add `--greedy`.
