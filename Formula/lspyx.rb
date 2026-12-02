@@ -5,23 +5,23 @@ class Lspyx < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/iyazerski/lspyx/releases/download/v0.6.2/lspyx-aarch64-apple-darwin.tar.gz"
-      sha256 "096d6113c66781b7d9ba776b0b33460d61368d297390e4e2964f6638972a5dc4"
+      url "https://github.com/iyazerski/lspyx/releases/download/v0.7.0/lspyx-aarch64-apple-darwin.tar.gz"
+      sha256 "4bf86171ffb87d000034f147533a2183f1e52b2398e4fcbae49bd40a6c7026e1"
     end
     on_intel do
-      url "https://github.com/iyazerski/lspyx/releases/download/v0.6.2/lspyx-x86_64-apple-darwin.tar.gz"
-      sha256 "2603c0e3f50adf2ca829ff212a9375d1b615fd6828ee2b34b7ef63d28799cf75"
+      url "https://github.com/iyazerski/lspyx/releases/download/v0.7.0/lspyx-x86_64-apple-darwin.tar.gz"
+      sha256 "8c5d0bb7a39ce6ab285839ccc3dffac62771cf3d5e9456b4f4ab453343072d28"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/iyazerski/lspyx/releases/download/v0.6.2/lspyx-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "4f3866eec97ab0d8cbb5b41f92acda585f145d34b498783e9f951d1db6a4c2da"
+      url "https://github.com/iyazerski/lspyx/releases/download/v0.7.0/lspyx-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "c48bfa3ed61ee8148cf7af712708a25e79a56ad7b744821011ade32cc6af8736"
     end
     on_intel do
-      url "https://github.com/iyazerski/lspyx/releases/download/v0.6.2/lspyx-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "a93e42e809bb8a61fc1a7c3575cd731e63334d2c7ae711bb7b1ec7f2a55730b8"
+      url "https://github.com/iyazerski/lspyx/releases/download/v0.7.0/lspyx-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "4cb7cbde057900beb178da195bb977c9914913d1f70694a34278ce32558ed277"
     end
   end
 
