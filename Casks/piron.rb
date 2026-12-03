@@ -1,5 +1,5 @@
 cask "piron" do
-  version "0.4.1"
+  version "0.4.2"
   sha256 :no_check
 
   url "https://github.com/iyazerski/piron/releases/download/v#{version}/Piron.zip"
