@@ -32,9 +32,5 @@ cask "piron" do
 
   caveats <<~EOS
     Piron guides you through installing pi and signing in to a model provider on first launch.
-
-    Piron isn't notarized by Apple, so macOS blocks it the first time you open it.
-    To allow it, open Piron once, then go to System Settings > Privacy & Security
-    and click "Open Anyway" next to the message about Piron.
   EOS
 end

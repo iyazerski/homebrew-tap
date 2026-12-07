@@ -26,10 +26,4 @@ cask "clipsync" do
     "~/Library/Logs/clipsync",
     "~/Library/Logs/clipsync.log",
   ]
-
-  caveats <<~EOS
-    clipsync isn't notarized by Apple, so macOS blocks it the first time you open it.
-    To allow it, open clipsync once, then go to System Settings > Privacy & Security
-    and click "Open Anyway" next to the message about clipsync.
-  EOS
 end
