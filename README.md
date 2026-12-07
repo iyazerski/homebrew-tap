@@ -33,7 +33,7 @@ brew install lspyx
 
 ## Unsigned apps
 
-These apps aren't notarized by Apple, so macOS blocks each one the first time you open it. To allow it, open the app once, then go to **System Settings > Privacy & Security** and click **Open Anyway**. macOS asks only once per app.
+Fettle isn't notarized by Apple yet, so macOS blocks it the first time you open it. To allow it, open Fettle once, then go to **System Settings > Privacy & Security** and click **Open Anyway**. macOS asks only once.
 
 ## Updates
 
