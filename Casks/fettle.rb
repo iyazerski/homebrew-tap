@@ -27,9 +27,4 @@ cask "fettle" do
     "~/Library/Logs/fettle.log",
   ]
 
-  caveats <<~EOS
-    Fettle isn't notarized by Apple, so macOS blocks it the first time you open it.
-    To allow it, open Fettle once, then go to System Settings > Privacy & Security
-    and click "Open Anyway" next to the message about Fettle.
-  EOS
 end
