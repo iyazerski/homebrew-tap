@@ -26,5 +26,4 @@ cask "fettle" do
     "~/Library/LaunchAgents/dev.iyazerski.fettle.plist",
     "~/Library/Logs/fettle.log",
   ]
-
 end

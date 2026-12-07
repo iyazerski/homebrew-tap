@@ -31,10 +31,6 @@ brew install lspyx
 | [lspyx](https://github.com/iyazerski/lspyx) | `brew install iyazerski/tap/lspyx` | Python code navigation and diagnostics for AI coding agents, as an MCP server and CLI. Runs on macOS and Linux. |
 | [clipsync](https://github.com/iyazerski/clipsync) | `brew install --cask iyazerski/tap/clipsync` | Copy on one device, paste on another. Sync your clipboard across Mac, Windows, and Android. |
 
-## Unsigned apps
-
-Fettle isn't notarized by Apple yet, so macOS blocks it the first time you open it. To allow it, open Fettle once, then go to **System Settings > Privacy & Security** and click **Open Anyway**. macOS asks only once.
-
 ## Updates
 
 Each project's release pipeline updates its cask or formula here. Apps that update themselves, like Fettle, Piron, and clipsync, are marked `auto_updates`, so `brew upgrade` leaves them alone unless you add `--greedy`.
