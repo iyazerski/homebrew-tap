@@ -1,6 +1,6 @@
 cask "fettle" do
-  version "0.5.26"
-  sha256 "394aebf4a2f7a2cdcda1102ed24c1c4b2a13bd10603b80ea76ff078d006b8ae4"
+  version "0.6.0"
+  sha256 "f1f9ca09042cf366d0210205d1007e99c1ec12aa9ada434bb02613ef0ad3bb7e"
 
   url "https://github.com/iyazerski/fettle/releases/download/v#{version}/Fettle.zip"
   name "Fettle"
@@ -13,7 +13,6 @@ cask "fettle" do
   end
 
   auto_updates true
-  depends_on arch: :arm64
   depends_on macos: :ventura
 
   app "Fettle.app"
