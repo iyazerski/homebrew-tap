@@ -1,6 +1,6 @@
 cask "clipsync" do
-  version "0.3.0"
-  sha256 "95f946ec7020cddfffc34a643ed6dd11a5280c1c2b05f14afa689be1ed6d8a02"
+  version "0.3.2"
+  sha256 "eb2a27b0da0ab63431952b4634d740dba8a52bbf08d0c7df1617cc07ce7acda5"
 
   url "https://github.com/iyazerski/clipsync/releases/download/v#{version}/clipsync-#{version}-darwin-universal.tar.gz"
   name "clipsync"
