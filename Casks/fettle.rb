@@ -1,6 +1,6 @@
 cask "fettle" do
-  version "0.6.8"
-  sha256 "52e2a058f61902f84eb5ae125a9021288d8f9be09b0c89d8200b55cbd7fcf52b"
+  version "0.7.0"
+  sha256 "6c7f5926ea34b4900a5e8b80319383f2217fbd77a9eb1d481c785b558734429c"
 
   url "https://github.com/iyazerski/fettle/releases/download/v#{version}/Fettle.zip"
   name "Fettle"
