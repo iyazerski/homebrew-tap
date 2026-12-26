@@ -1,6 +1,6 @@
 cask "piron" do
-  version "0.8.0"
-  sha256 "d7c532f94617b821bd4d1a1ab4c8de0bf39d0211436e3ca0fd94685f1832a06c"
+  version "0.9.0"
+  sha256 "d3d3efb6568ca28118eea5a6da92ef33961fbe5574cc99b0d6856bb7a4ae750d"
 
   url "https://github.com/iyazerski/piron/releases/download/v#{version}/Piron.zip"
   name "Piron"
